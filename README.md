@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#21382](https://github.com/omacom/omarchy/issues/21382) in [omacom/omarchy](https://github.com/omacom/omarchy)
-2. 🎉 Merged PR [#78](https://github.com/JannikWempe/mcp-lexware-office/pull/78) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
-3. 💪 Opened PR [#78](https://github.com/JannikWempe/mcp-lexware-office/pull/78) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
-4. 🎉 Merged PR [#77](https://github.com/JannikWempe/mcp-lexware-office/pull/77) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
+1. 🎉 Merged PR [#80](https://github.com/JannikWempe/mcp-lexware-office/pull/80) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
+2. 💪 Opened PR [#80](https://github.com/JannikWempe/mcp-lexware-office/pull/80) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
+3. 🗣 Commented on [#6678](https://github.com/anomalyco/sst/issues/6678#issuecomment-7518534944) in [anomalyco/sst](https://github.com/anomalyco/sst)
+4. ❗ Opened issue [#21382](https://github.com/omacom/omarchy/issues/21382) in [omacom/omarchy](https://github.com/omacom/omarchy)
 <!--END_SECTION:activity-->
