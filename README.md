@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#21568](https://github.com/omacom/omarchy/issues/21568#issuecomment-7580055270) in [omacom/omarchy](https://github.com/omacom/omarchy)
-2. 🗣 Commented on [#21568](https://github.com/omacom/omarchy/issues/21568#issuecomment-7579524942) in [omacom/omarchy](https://github.com/omacom/omarchy)
-3. 🎉 Merged PR [#80](https://github.com/JannikWempe/mcp-lexware-office/pull/80) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
-4. 💪 Opened PR [#80](https://github.com/JannikWempe/mcp-lexware-office/pull/80) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
+1. 🎉 Merged PR [#81](https://github.com/JannikWempe/mcp-lexware-office/pull/81) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
+2. 💪 Opened PR [#81](https://github.com/JannikWempe/mcp-lexware-office/pull/81) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
+3. 🗣 Commented on [#21568](https://github.com/omacom/omarchy/issues/21568#issuecomment-7580055270) in [omacom/omarchy](https://github.com/omacom/omarchy)
+4. 🗣 Commented on [#21568](https://github.com/omacom/omarchy/issues/21568#issuecomment-7579524942) in [omacom/omarchy](https://github.com/omacom/omarchy)
 <!--END_SECTION:activity-->
