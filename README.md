@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#81](https://github.com/JannikWempe/mcp-lexware-office/pull/81) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
-2. 💪 Opened PR [#81](https://github.com/JannikWempe/mcp-lexware-office/pull/81) in [JannikWempe/mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)
-3. 🗣 Commented on [#21568](https://github.com/omacom/omarchy/issues/21568#issuecomment-7580055270) in [omacom/omarchy](https://github.com/omacom/omarchy)
-4. 🗣 Commented on [#21568](https://github.com/omacom/omarchy/issues/21568#issuecomment-7579524942) in [omacom/omarchy](https://github.com/omacom/omarchy)
+1. ❗ Opened issue [#687](https://github.com/onecli/onecli/issues/687) in [onecli/onecli](https://github.com/onecli/onecli)
+2. 🗣 Commented on [#11](https://github.com/jweaver60/link-studio/issues/11#issuecomment-7670114406) in [jweaver60/link-studio](https://github.com/jweaver60/link-studio)
+3. 🗣 Commented on [#6](https://github.com/illegalstudio/linkctl/issues/6#issuecomment-7670114204) in [illegalstudio/linkctl](https://github.com/illegalstudio/linkctl)
+4. ❗ Opened issue [#6](https://github.com/illegalstudio/linkctl/issues/6) in [illegalstudio/linkctl](https://github.com/illegalstudio/linkctl)
 <!--END_SECTION:activity-->
