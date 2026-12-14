@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#687](https://github.com/onecli/onecli/issues/687) in [onecli/onecli](https://github.com/onecli/onecli)
-2. 🗣 Commented on [#11](https://github.com/jweaver60/link-studio/issues/11#issuecomment-7670114406) in [jweaver60/link-studio](https://github.com/jweaver60/link-studio)
-3. 🗣 Commented on [#6](https://github.com/illegalstudio/linkctl/issues/6#issuecomment-7670114204) in [illegalstudio/linkctl](https://github.com/illegalstudio/linkctl)
-4. ❗ Opened issue [#6](https://github.com/illegalstudio/linkctl/issues/6) in [illegalstudio/linkctl](https://github.com/illegalstudio/linkctl)
+1. ❗ Opened issue [#644](https://github.com/huacnlee/omamail/issues/644) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+2. 💪 Opened PR [#261](https://github.com/x3me/omacal/pull/261) in [x3me/omacal](https://github.com/x3me/omacal)
+3. ❗ Opened issue [#260](https://github.com/x3me/omacal/issues/260) in [x3me/omacal](https://github.com/x3me/omacal)
+4. ❗ Opened issue [#687](https://github.com/onecli/onecli/issues/687) in [onecli/onecli](https://github.com/onecli/onecli)
 <!--END_SECTION:activity-->
