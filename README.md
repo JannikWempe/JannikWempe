@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#644](https://github.com/huacnlee/omamail/issues/644) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
-2. 💪 Opened PR [#261](https://github.com/x3me/omacal/pull/261) in [x3me/omacal](https://github.com/x3me/omacal)
-3. ❗ Opened issue [#260](https://github.com/x3me/omacal/issues/260) in [x3me/omacal](https://github.com/x3me/omacal)
-4. ❗ Opened issue [#687](https://github.com/onecli/onecli/issues/687) in [onecli/onecli](https://github.com/onecli/onecli)
+1. ❗ Opened issue [#2706](https://github.com/UsefulSoftwareCo/executor/issues/2706) in [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor)
+2. ❗ Opened issue [#644](https://github.com/huacnlee/omamail/issues/644) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+3. 💪 Opened PR [#261](https://github.com/x3me/omacal/pull/261) in [x3me/omacal](https://github.com/x3me/omacal)
+4. ❗ Opened issue [#260](https://github.com/x3me/omacal/issues/260) in [x3me/omacal](https://github.com/x3me/omacal)
 <!--END_SECTION:activity-->
