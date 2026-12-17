@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2706](https://github.com/UsefulSoftwareCo/executor/issues/2706) in [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor)
-2. ❗ Opened issue [#644](https://github.com/huacnlee/omamail/issues/644) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
-3. 💪 Opened PR [#261](https://github.com/x3me/omacal/pull/261) in [x3me/omacal](https://github.com/x3me/omacal)
-4. ❗ Opened issue [#260](https://github.com/x3me/omacal/issues/260) in [x3me/omacal](https://github.com/x3me/omacal)
+1. 🗣 Commented on [#83](https://github.com/the-momentum/open_wearables_ios_sdk/issues/83#issuecomment-7809416783) in [the-momentum/open_wearables_ios_sdk](https://github.com/the-momentum/open_wearables_ios_sdk)
+2. ❗ Opened issue [#2706](https://github.com/UsefulSoftwareCo/executor/issues/2706) in [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor)
+3. ❗ Opened issue [#644](https://github.com/huacnlee/omamail/issues/644) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+4. 💪 Opened PR [#261](https://github.com/x3me/omacal/pull/261) in [x3me/omacal](https://github.com/x3me/omacal)
 <!--END_SECTION:activity-->
