@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#26](https://github.com/typecraft-dev/oma-cast/pull/26#issuecomment-7836313690) in [typecraft-dev/oma-cast](https://github.com/typecraft-dev/oma-cast)
-2. 💪 Opened PR [#132](https://github.com/typecraft-dev/oma-cast/pull/132) in [typecraft-dev/oma-cast](https://github.com/typecraft-dev/oma-cast)
-3. 🗣 Commented on [#83](https://github.com/the-momentum/open_wearables_ios_sdk/issues/83#issuecomment-7809416783) in [the-momentum/open_wearables_ios_sdk](https://github.com/the-momentum/open_wearables_ios_sdk)
-4. ❗ Opened issue [#2706](https://github.com/UsefulSoftwareCo/executor/issues/2706) in [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor)
+1. ❗ Opened issue [#7065](https://github.com/anomalyco/sst/issues/7065) in [anomalyco/sst](https://github.com/anomalyco/sst)
+2. 💪 Opened PR [#654](https://github.com/huacnlee/omamail/pull/654) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+3. ❗ Opened issue [#653](https://github.com/huacnlee/omamail/issues/653) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+4. 🗣 Commented on [#484](https://github.com/huacnlee/omamail/issues/484#issuecomment-7842026080) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
 <!--END_SECTION:activity-->
