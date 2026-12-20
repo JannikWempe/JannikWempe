@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#7065](https://github.com/anomalyco/sst/issues/7065) in [anomalyco/sst](https://github.com/anomalyco/sst)
-2. 💪 Opened PR [#654](https://github.com/huacnlee/omamail/pull/654) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
-3. ❗ Opened issue [#653](https://github.com/huacnlee/omamail/issues/653) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
-4. 🗣 Commented on [#484](https://github.com/huacnlee/omamail/issues/484#issuecomment-7842026080) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+1. 🗣 Commented on [#10302](https://github.com/getpaseo/paseo/issues/10302#issuecomment-7892880429) in [getpaseo/paseo](https://github.com/getpaseo/paseo)
+2. 🎉 Merged PR [#654](https://github.com/huacnlee/omamail/pull/654) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+3. 🗣 Commented on [#659](https://github.com/huacnlee/omamail/issues/659#issuecomment-7886485738) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+4. ❗ Opened issue [#659](https://github.com/huacnlee/omamail/issues/659) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
 <!--END_SECTION:activity-->
