@@ -53,8 +53,8 @@ Visit [my website 🔗](https://wempe.dev) to learn more about me.
 <em>Note: The vast majority of my daily work has to happen in private repositories. Those activities are not shown here.</em>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#14391](https://github.com/getpaseo/paseo/issues/14391#issuecomment-7942778055) in [getpaseo/paseo](https://github.com/getpaseo/paseo)
-2. 🗣 Commented on [#10302](https://github.com/getpaseo/paseo/issues/10302#issuecomment-7892880429) in [getpaseo/paseo](https://github.com/getpaseo/paseo)
-3. 🎉 Merged PR [#654](https://github.com/huacnlee/omamail/pull/654) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
-4. 🗣 Commented on [#659](https://github.com/huacnlee/omamail/issues/659#issuecomment-7886485738) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
+1. ❗ Opened issue [#2726](https://github.com/UsefulSoftwareCo/executor/issues/2726) in [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor)
+2. 🗣 Commented on [#14391](https://github.com/getpaseo/paseo/issues/14391#issuecomment-7942778055) in [getpaseo/paseo](https://github.com/getpaseo/paseo)
+3. 🗣 Commented on [#10302](https://github.com/getpaseo/paseo/issues/10302#issuecomment-7892880429) in [getpaseo/paseo](https://github.com/getpaseo/paseo)
+4. 🎉 Merged PR [#654](https://github.com/huacnlee/omamail/pull/654) in [huacnlee/omamail](https://github.com/huacnlee/omamail)
 <!--END_SECTION:activity-->
